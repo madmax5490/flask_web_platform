@@ -4,20 +4,27 @@
     <meta charset="UTF-8">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/libs/bootstrap.min.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <script src="https://kit.fontawesome.com/bace61202c.js" crossorigin="anonymous"></script>
+    {% block style %}{% endblock %}
     <title>{% block title %}{% endblock %}</title>
 </head>
 
 <body>
 
-<header class="header"> {% include 'main/_header.html' %}</header>
-<div class="page">
 
-    <main class="content">{% block content %}{% endblock %}</main>
+<div class="page">
+    <header class="header"> {% include 'main/_header.html' %}</header>
+    {% include 'main/_flash.html' %}
+    <main class="content">
+        <h1>{{ self.title() }}</h1>
+        {% block content %}{% endblock %}
+    </main>
     <footer class="py-3 m-4">{% include 'main/_footer.html' %}</footer>
 </div>
 
 
 <script> src = "{{  url_for('static', filename='js/libs/bootstrap.min.js')  }}"</script>
 <script> src = "{{  url_for('static', filename='js/app.js')  }}"</script>
+{% block script %}{% endblock %}
 </body>
 </html>

@@ -1,6 +1,6 @@
-# Project Name
+# Small school dashboard
 
-Small Python web application using Flask with environment variable configuration. Contains backend Python code and optional JavaScript assets.
+Small Python web application using Flask with environment variable configuration. Contains backend Python code and optional JavaScript assets. Pretend to be school website with registration+authentication logic and possibility to create posts  containging images on updating dashboard.
 
 ## Features
 

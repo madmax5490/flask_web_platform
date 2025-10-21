@@ -66,11 +66,13 @@ npm run build
 ```
 ## Project structure
 app/ — application package (blueprints, models, config)
-run.py — WSGI entrypoint (application = create_app())
-requirements.txt — Python dependencies
-tests/ — test suite
-static/ and templates/ — frontend assets (if present)
 
-## License
-This project is licensed under the MIT License. See the LICENSE file for details.   
+run.py — WSGI entrypoint (application = create_app())
+
+requirements.txt — Python dependencies
+
+tests/ — test suite
+
+static/ and templates/ — frontend assets (if present)
+  
 
